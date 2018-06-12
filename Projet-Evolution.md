@@ -152,8 +152,9 @@ permettrait de décrocher le budget que vous demandez pour réaliser votre proje
 
 # Évaluations
 Voici la grille d’évaluation qui sera utilisée :
-GUIDE DE NOTATION
-A Les objectifs définis sont dépassés
+
+### GUIDE DE NOTATION
+A Les objectifs définis sont dépassés.
 B Les objectifs définis sont atteints.
-C Les objectifs définis ne sont pas atteints - écarts constatés
+C Les objectifs définis ne sont pas atteints - écarts constatés.
 D Les objectifs définis ne sont pas atteints - écarts critiques constatés.
