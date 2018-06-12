@@ -11,11 +11,13 @@
 
 # Contexte
 Vous venez d’être embauché dans l’entreprise CYC (Customize Your Car) de réputation internationale dont les
-activités se décomposent en deux pôles. Le premier pôle s’occupe des activités de rénovation des véhicules de
-collection et le second à en charge les personnalisations de véhicules en tout genre (Moto, voiture, etc.) suivant
-les demandes plus ou moins excentriques des clients. Cela peut prendre la forme de simple peinture jusqu’à la
-modification des moteurs et carrosseries.
+activités se décomposent en deux pôles.
+Le premier pôle s’occupe des activités de rénovation des véhicules de collection et le second à en charge les personnalisations de véhicules en tout genre (Moto, voiture, etc.) suivant les demandes plus ou moins excentriques des clients. Cela peut prendre la forme de simple peinture jusqu’à la modification des moteurs et carrosseries.
+
 Voici la disposition des locaux.
+
+![](http://i63.tinypic.com/s5hea9.png)
+
 L’aile Nord dispose d’un atelier au RdC et des bureaux et salles de réunion à l’étage.
 L’aile Sud dispose d’un atelier au RdC et des bureaux et salles de réunion à l’étage.
 Le bâtiment principal dispose d’un Showroom et d’un restaurant d’entreprise au RdC et des bureaux à l’étage.
