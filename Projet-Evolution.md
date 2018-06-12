@@ -4,12 +4,12 @@
 # Version 26/09/2017
 
 ## Objectifs pédagogiques :
-##  Maîtriser l’installation, la configuration, l’administration, l’optimisation et la maintenance d’un système
-## d’exploitation dans un environnement propriétaire « Windows ».
-##  Maîtriser l’installation, la configuration, l’administration, l’optimisation et la maintenance d’un système
-## d’exploitation dans un environnement libre « Linux ».
-##  Maîtriser le fonctionnement des réseaux locaux (câblage, protocole, plan d’adressage).
-##  Rédiger des rapports écrits adaptés au contexte professionnel
+### Maîtriser l’installation, la configuration, l’administration, l’optimisation et la maintenance d’un système
+d’exploitation dans un environnement propriétaire « Windows ».
+### Maîtriser l’installation, la configuration, l’administration, l’optimisation et la maintenance d’un système
+d’exploitation dans un environnement libre « Linux ».
+### Maîtriser le fonctionnement des réseaux locaux (câblage, protocole, plan d’adressage).
+### Rédiger des rapports écrits adaptés au contexte professionnel
 
 # Contexte
 Vous venez d’être embauché dans l’entreprise CYC (Customize Your Car) de réputation internationale dont les
